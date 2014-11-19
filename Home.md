@@ -1,4 +1,6 @@
-Documentation Overview:
+# anti-ddos Home
+
+This page is an overview of the documentation.
 
 ## [[Requirements and Goals]]
 
@@ -28,6 +30,6 @@ Things like OpenFlow integration.
 
 ## Contact
 
-Home: https://github.com/radicallyopensecurity/anti-ddos
-Email: devin@radicallyopensecurity.com
-IRC: (ask for information)
+- **Home**: https://github.com/radicallyopensecurity/anti-ddos
+- **Email**: devin@radicallyopensecurity.com
+- **IRC**: (ask for information)
