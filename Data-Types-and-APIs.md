@@ -1,13 +1,19 @@
 ## Common APIs
 
-- Component Bus API: register/deregister/send-msg/recv-msg
-- Event API: listen/broadcast/replay>EventStream
-- Repository API: store(type, TimeRange, data)/fetch(type, TimeRange)>Datums
-- Collector API: init(config)/connect/disconnect/next>Datum
-- Datum API: get-metadata/get-flows
+### Module API
 
-## Data Types
+- init(config)
+- restore(state)
+- status() > Status
+- tick(time) - move the internal clock forward, indicating no new data
+- snapshot() > State
+- stop()
 
+## Common Data Types
+
+- Datum
+-- get-metadata
+-- get-flows
 - FlowQuery: TimeRange, source(network/port-range), dest(network/port-range)
 - TimeRange: start-time, end-time
 - Flow: FlowSpec, Packets, Bytes
