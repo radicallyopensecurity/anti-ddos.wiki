@@ -8,12 +8,12 @@ API:
 
 ### SQLite Storage
 
-config: database path
-state: None
+- config: database path
+- state: None
 
 ### PostgreSQL Storage
 
-config: database name, server, password
+- config: database name, server, password
 
 Note: this requires external setup, so save until a later version
 
@@ -24,4 +24,5 @@ Note: this requires external setup, so save until a later version
 - list()
 
 type Snapshot: module-spec, time, state
+
 type Module-Spec: module-name, module-config
