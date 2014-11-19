@@ -10,23 +10,30 @@ anti-ddos is a DDoS (Distributed Denial of Service) detection and mitigation app
 
 It uses a modular architecture where the different modules can communicate via a messaging bus and well-defined interfaces. This allows easy testing, scaling and extensibility. The global configuration system connects this modules.
 
-## [[Component Overview]]
+## Event Subsystem
 
-A list of components:
+A large portion of the logic is dedicated to event processing. For an overview go to [[Event Subsystem]] or see the overview of [[Event Engines]], including:
 
 - data collectors
 - analyses engines
 - alarm interfaces (email)
-- reporting interfaces (web, CLI, PDFs) 
 - mitigation engines
+
+## [[Interface Components]]
+
+Ways to get to a running system for a user. Web UIs, CLIs, etc...
 
 ## [[Data Types and APIs]]
 
 The common data types and interfaces for communicating between modules.
 
+## [[Utility Components]]
+
+For notes about internal systems, like low-level storage.
+
 ## [[Future Ideas]]
 
-Things like OpenFlow integration.
+Small notes about possible future improvements.
 
 ## Contact
 
