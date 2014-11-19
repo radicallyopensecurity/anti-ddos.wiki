@@ -1,10 +1,10 @@
 Documentation Overview:
 
-## [Requirements and Goals]
+## [[Requirements and Goals]]
 
 anti-ddos is a DDoS (Distributed Denial of Service) detection and mitigation appliance. This document has more details and background.
 
-## [High Level Architecture]
+## [[High Level Architecture]]
 
 It uses a modular architecture connected by various data repositories and an event bus, for example:
 
@@ -14,11 +14,11 @@ It uses a modular architecture connected by various data repositories and an eve
 - reporting interfaces (web, CLI, PDFs) 
 - mitigation engines
 
-## [Data Types and APIs]
+## [[Data Types and APIs]]
 
 The common data types and APIs for communicating between modules.
 
-## [Future Ideas]
+## [[Future Ideas]]
 
 Things like OpenFlow integration.
 
