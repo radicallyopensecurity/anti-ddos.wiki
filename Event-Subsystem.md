@@ -1,8 +1,8 @@
 # Introduction
 
-A large portion of the work involved in our anti-DDoS appliance can be thought of in the context of event processing. Collection modules generates events from outside sources, which can be aggregated, filtered or manipulated by a number of internal modules, then queried by outside modules.
+A large portion of the work involved in our anti-DDoS appliance can be thought of in the context of event processing. Collection engines generates events from outside sources, which can be aggregated, filtered or manipulated by a number of internal engines, then fed to output engines or queried by outside modules.
 
-The individual modules can be naive, expecting an in-order stream of events and periodic ticks. The global engine will handle snapshotting and replaying to ensure derived events are recreated as needed.
+The individual [[Event Engines]] can be naive, expecting an in-order stream of events and periodic ticks. The global engine will handle snapshotting and replaying to ensure derived events are recreated as needed.
 
 ### Challenges
 
