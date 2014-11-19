@@ -6,7 +6,11 @@ anti-ddos is a DDoS (Distributed Denial of Service) detection and mitigation app
 
 ## [[High Level Architecture]]
 
-It uses a modular architecture connected by various data repositories and an event bus, for example:
+It uses a modular architecture where the different modules can communicate via a messaging bus and well-defined interfaces. This allows easy testing, scaling and extensibility. The global configuration system connects this modules.
+
+## [[Component Overview]]
+
+A list of components:
 
 - data collectors
 - analyses engines
@@ -16,7 +20,7 @@ It uses a modular architecture connected by various data repositories and an eve
 
 ## [[Data Types and APIs]]
 
-The common data types and APIs for communicating between modules.
+The common data types and interfaces for communicating between modules.
 
 ## [[Future Ideas]]
 
