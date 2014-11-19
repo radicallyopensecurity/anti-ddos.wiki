@@ -2,6 +2,12 @@
 
 This page is an overview of the documentation.
 
+## Terminology
+
+- Module: a loadable, configurable component in this modular architecture
+- Event: a thing at a specific time (and duration)
+- Engine: a event-processing module
+
 ## [[Requirements and Goals]]
 
 anti-ddos is a DDoS (Distributed Denial of Service) detection and mitigation appliance. This document has more details and background.
@@ -19,17 +25,11 @@ A large portion of the logic is dedicated to event processing. For an overview g
 - alarm interfaces (email)
 - mitigation engines
 
-## [[Interface Components]]
+## Components
 
-Ways to get to a running system for a user. Web UIs, CLIs, etc...
-
-## [[Data Types and APIs]]
-
-The common data types and interfaces for communicating between modules.
-
-## [[Utility Components]]
-
-For notes about internal systems, like low-level storage.
+- [[Interface Components]] - ways to get to a running system for a user. Web UIs, CLIs, etc...
+- [[Utility Components]] - notes about internal systems, like low-level storage.
+- and some common [[Data Types and APIs]] that are used throughout
 
 ## [[Future Ideas]]
 
