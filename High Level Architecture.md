@@ -4,13 +4,13 @@
 
 Messaging Bus
 - Control Engine
- - Collection Engine
-  - Netflow Repository
- - Event Bus
-  - Summary Engine
-   - Event Detection Engine
-    - Alarm Engine
- - WebUI Engine
+    - Collection Engine
+        - Netflow Repository
+    - Event Bus
+        - Summary Engine
+            - Event Detection Engine
+                - Alarm Engine
+    - WebUI Engine
 
 ## Configuration System
 
