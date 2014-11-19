@@ -1,10 +1,10 @@
 # Intro
 
-This is a living draft of the architecture design for a DDOS detection and mitigation appliance.
+This is a early-stage project to build a DDOS detection and mitigation appliance.
 
 # Project Name
 
-For now I have used "anti-ddos" as the project name.
+For now I have used "anti-ddos" as the project name. To be discussed...
 
 # Project Scope
 
