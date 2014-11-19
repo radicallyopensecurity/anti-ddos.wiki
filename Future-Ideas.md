@@ -13,11 +13,13 @@ CLI, API
 
 ## Mitigation Modules
 
-config: device
-input: DDoS begin/end events
-task: establishes mitigations
-state: current-mitigations
+definition:
+- config: device
+- input: DDoS begin/end events
+- task: establishes mitigations
+- state: current-mitigations
 
+types:
 - Local Scrubbing engine
 - Openflow configuration engine
 - netconf router config engine
