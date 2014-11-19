@@ -16,3 +16,12 @@ state: None
 config: database name, server, password
 
 Note: this requires external setup, so save until a later version
+
+## Snapshot storage
+
+- store(snapshot)
+- load_latest(module-spec)
+- list()
+
+type Snapshot: module-spec, time, state
+type Module-Spec: module-name, module-config
