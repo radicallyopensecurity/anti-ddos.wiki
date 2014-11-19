@@ -23,18 +23,18 @@ Logic:
 
 ### Netflow Collection
 
-config: router connection settings
-input: None
-state: maybe, last fetched data
-output: flow-events
+- config: router connection settings
+- input: None
+- state: maybe, last fetched data
+- output: flow-events
 
 ## Analysis Modules
 
 ### Summary Engine
 
-config: time-bucket-size
-input: flow-events
-output: summary-events
+- config: time-bucket-size
+- input: flow-events
+- output: summary-events
 
 type SummaryEvent: time-bucket, counts per-IP, per-port, per-network
 
@@ -42,18 +42,18 @@ type SummaryEvent: time-bucket, counts per-IP, per-port, per-network
 
 This takes summary events and recognises when a DDoS is occurring.
 
-input: summary-events
-output: DDOS start/end events
-state: ongoing DDoS events
+- input: summary-events
+- output: DDOS start/end events
+- state: ongoing DDoS events
 
 ### Email Alarm Engine
 
 This reads the event stream and makes decisions about and generates alarms.
 
-config: threshold, address, backoff-period
-inputs: event stream
-task: creates email alarms
-state: time, last-alarmed, current-mitigations, etc...
+- config: threshold, address, backoff-period
+- inputs: event stream
+- task: creates email alarms
+- state: time, last-alarmed, current-mitigations, etc...
 
 ## Interface Modules
 
