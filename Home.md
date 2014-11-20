@@ -21,7 +21,7 @@ Although the configuration is flat but logically you can think of them as severa
 
 For details see:
 - [[Module Subsystem]] - understand how modules fit in the container and communicate
-- [[Configuration]]
+- [[Configuration]] - a simple YAML file based that initiates modules
 
 ## [[Event Subsystem]]
 
