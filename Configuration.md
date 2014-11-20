@@ -20,15 +20,6 @@ database:
   path: /var/lib/anti-ddos.sqlite3
 ```
 
-### Defaults and implied types
-
-To simplify configuration, there are a number of default types:
-
-Module Name | Default type
-------------|------------- 
-event-bus   | event-bus
-database    | sqlite3
-
 ### Modifying the configuration
 
 To reload the configuration, first stop the application. The container will stop each module and save it's state. When the application is restarted, the modules will all resume from where they left off. This is done automatically when editing the configuration via the WebUI.
