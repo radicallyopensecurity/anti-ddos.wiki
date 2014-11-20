@@ -21,7 +21,7 @@ Although the configuration is flat and all modules  but logically they obey a hi
 
 TODO: Create messaging and config system page
 
-### [[Event Subsystem]]
+## [[Event Subsystem]]
 
 A large portion of the logic is dedicated to event processing. As events are generated, the event bus module ensures the derived events are created in real-time or as needed for historical processing. Using snapshotting and simple dependency analysis, the individual engines can stay simple and naive.
 
