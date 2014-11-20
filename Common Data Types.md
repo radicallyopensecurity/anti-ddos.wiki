@@ -1,14 +1,3 @@
-## Common APIs
-
-### Module API
-
-- init(config)
-- restore(state)
-- status() > Status
-- tick(time) - move the internal clock forward, indicating no new data
-- snapshot() > State
-- stop()
-
 ## Common Data Types
 
 - Datum
