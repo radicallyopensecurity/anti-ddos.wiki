@@ -6,6 +6,11 @@ This is a early-stage project to build a DDOS detection and mitigation appliance
 
 For now I have used "anti-ddos" as the project name. To be discussed...
 
+# Tools and Languages
+
+- primary language: python
+- packaging: for now, a python distribution. Maybe later, Docker.
+
 # Project Scope
 
 Initially, we must support:
