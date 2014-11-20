@@ -6,7 +6,7 @@ To configure a module, add a mapping to the top-level mapping. Specify which cla
 
 ```yaml
 <name>:
-  [ type: <registered-name> ]
+  [ type: <type> ]
   <param1>: <value1>
   <param2>: <value2>
   ...
