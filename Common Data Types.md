@@ -1,6 +1,7 @@
 ## Generic 
 
 - TimeRange: start-time, end-time
+- TimeSpan: days, minutes, hours, seconds, etc...
 
 ## Flow Related
 
