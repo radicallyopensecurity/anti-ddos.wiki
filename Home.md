@@ -17,9 +17,11 @@ anti-ddos is a DDoS (Distributed Denial of Service) detection and mitigation app
 We use a modular architecture where the different modules can communicate via a messaging bus and well-defined interfaces. This allows easy testing, scaling and extensibility. The global configuration system connects this modules.
 
 When the system starts it initialising all modules based on their configuration
-Although the configuration is flat and all modules  but logically they obey a hierarchy like shown below.
+Although the configuration is flat but logically you can think of them as several subsystems.
 
-TODO: Create messaging and config system page
+For details see:
+- [[Module Subsystem]] - understand how modules fit in the container and communicate
+- [[Configuration]]
 
 ## [[Event Subsystem]]
 
@@ -41,7 +43,7 @@ All the types of events are stored in event repository, which uses a raw-data st
     - low-level storage
     - logging system
     - module snapshotting system
-- and some common [[Data Types and APIs]] that are used throughout
+- [[Common Data Types]] - that are used throughout
 
 ## [[Future Ideas]]
 
