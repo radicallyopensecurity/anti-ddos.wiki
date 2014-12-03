@@ -1,9 +1,7 @@
 TODO:
 - read [Traffic characteristics of common DoS tools](http://www.fi.muni.cz/reports/files/2014/FIMU-RS-2014-02.pdf), 2014 - long but promising
 
-## Attack Taxonomy 
-
-### Classes of Attacks
+## Classes of Attacks
 - Volume-based / Flood DDoS attacks
 - Amplification Attacks
 - Application DDoS attacks
@@ -12,7 +10,7 @@ TODO:
 - Zero-Day DDoS Attacks - take advantage of new vulnerabilities
 - Malformed packets
 
-### The Most Common Attacks
+## The Most Common Attacks
 - HTTP Flood (39% in 2012)
     - Slow Attacks
         - tool Slowloris - slowly write perpetually partial HTTP requests
