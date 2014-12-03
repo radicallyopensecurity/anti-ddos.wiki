@@ -3,7 +3,7 @@ TODO:
 
 ## Attack Taxonomy 
 
-### Classes of attacks
+### Classes of Attacks
 - Volume-based / Flood DDoS attacks
 - Amplification Attacks
 - Application DDoS attacks
