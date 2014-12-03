@@ -1,9 +1,9 @@
-**TODO**
-- [Traffic characteristics of common DoS tools](http://www.fi.muni.cz/reports/files/2014/FIMU-RS-2014-02.pdf), 2014 - unread but looks promising
+TODO:
+- read [Traffic characteristics of common DoS tools](http://www.fi.muni.cz/reports/files/2014/FIMU-RS-2014-02.pdf), 2014 - long but promising
 
 ## Attack Taxonomy 
 
-### classes of attacks
+### Classes of attacks
 - Volume-based / Flood DDoS attacks
 - Amplification Attacks
 - Application DDoS attacks
@@ -12,7 +12,7 @@
 - Zero-Day DDoS Attacks - take advantage of new vulnerabilities
 - Malformed packets
 
-### the most common attacks
+### The Most Common Attacks
 - HTTP Flood (39% in 2012)
     - Slow Attacks
         - tool Slowloris - slowly write perpetually partial HTTP requests
@@ -40,7 +40,7 @@
 - Teardrop Attacks - TCP packets with overlapping, over-sized payloads causing deficiencies in old TCP stacks to crash
 - Land Attack Flows - Flows with the same Src IP & Dst IP. Causes the target machine to reply to itself continuously
 
-## popular generic attack tools
+## Popular Attack Tools
 - Metasploit Framework (MSF)
 - Low Orbit Ion Cannon
     - many connections in a short time on UDP port 80 from many IPs
@@ -50,7 +50,7 @@
 - High Orbit Ion Canon
 - Net Flood: ICMP (reply/request/any), UDP, TCP
 
-## detection methods:
+## Detection Methods
 - manual ACLs
 - anomalous bandwidth usage
 - anomalous CPU utilization
@@ -70,14 +70,14 @@
 - statistical, for example maintaining latest rates and exponential moving averages (baselines) of bytes and packets
 - soft computing methods (neural networks, radial basis functions, genetic algorithms)
 
-## Mitigation strategies
+## Mitigation Strategies
 - Remotely triggered black hole (RTBH)
 - resetting invalid TCP connections
 - Tightening Connection Limits and Timeouts
 - block CnC traffic to compromised internal hosts
 - redirect traffic (via upstream BGP) to scrubbing center
 
-## references
+## References
 - [Cisco DDOS Guide](http://www.cisco.com/web/about/security/intelligence/guide_ddos_defense.html)
 - [LOIC (Low Orbit Ion Cannon) DDoS/DoS Analysis](http://blog.spiderlabs.com/2011/01/loic-ddos-analysis-and-detection.html)
 - [Cisco's Cyber threat defence Design Guide](http://www.cisco.com/c/dam/en/us/solutions/collateral/enterprise-networks/threat-defense/cyber_threat_defense_design_guide.pdf) (Lanscape StealthWatch configuration)
@@ -85,7 +85,7 @@
 - [Detecting Distributed Denial of Service Attacks: Methods, Tools and Future Directions](http://www.cs.uccs.edu/~jkalita/papers/2013/BhuyanMonowarComputerJournal2013.pdf), 2013 paper
 - [DDoS Detection and Alerting](http://homepages.staff.os3.nl/~delaat/rp/2013-2014/p47/report.pdf), 2013 master's thesis using NfSen from UvA
 
-## related products
+## Related Products
 - Prolexic Technologies: DoS and DDoS Protection
 - AT&T Internet Protect: Distributed Denial of Service Defense
 - Verizon: DoS Defense Services
