@@ -11,6 +11,13 @@ These are the specific engines that can be registered in the [[Event Subsystem]]
 
 (maybe add one layer, raw-netflow-events -> generic flow events)
 
+notes:
+- In general, a NetFlow generator generates between 1000 and 5000 fps per 1 Gbps of traffic passing through it
+- record size (v9) ~ 34 bytes
+- traffic: 34-170KB/s = 3-14GB / day
+- recommended timers: inactive = 15, active = 60
+- [router config instructions](http://www.manageengine.com/products/netflow/help/index.html)
+
 ## Analysis
 
 ### Summary Engine
