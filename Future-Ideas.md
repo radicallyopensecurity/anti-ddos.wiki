@@ -1,7 +1,17 @@
 
 ## Collector Modules
 
-pcap, ip reputation, as reputation
+- pcap
+- ip reputation
+- as reputation
+- SPAN/RSPAN/ERSPAN
+- VACL Capture 
+- Router IP Traffic Export (RITE) 
+- Embedded Packet Capture (EPC)
+- Firewall Packet Capture
+- Juniper: cflow / J-Flow
+- NetStream / sFlow / IPFIX
+- SNMP
 
 ## Alarm Modules
 
