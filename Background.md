@@ -1,36 +1,4 @@
-# Intro
-
-This is a early-stage project to build a DDOS detection and mitigation appliance.
-
-# Project Name
-
-For now I have used "anti-ddos" as the project name. To be discussed...
-
-# Tools and Languages
-
-- primary language: python
-- packaging: for now, a python distribution. Maybe later, Docker.
-
-# Project Scope
-
-Initially, we must support:
-
-* a webUI for configuration and viewing collected data
-* netflow collection and storage
-* a packet analysis engine for DDoS-detection
-* email alarms
-
-Later, we plan support for:
-
-* sampled packet capture collection
-* mitigation setup via an external device
-
-General Requirements:
-
-* the design should be adaptable to a fast reaction time (about 1 second)
-* for most components, time is an abstract concept (so attacks can easily be replayed)
-
-# Background
+# Project Background
 
 A Distributed Denial-of-Service (DDoS) attack occurs when multiple systems flood the bandwidth or resources of one or more target systems, oftentimes web servers. This attack may originate from one or multiple compromised systems (i.e. a botnet). When a server is overloaded with connections, new connections can no longer be accepted. DDoS attackers oftentimes generate diverse attack traffic patterns and spoof IP sources both of which make it harder both to mitigate and to perform notice and takedowns.
 
