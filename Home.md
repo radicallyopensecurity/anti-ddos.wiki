@@ -9,7 +9,7 @@ anti-ddos is a DDoS (Distributed Denial of Service) detection and mitigation app
 
 ## TOC
 
-[[Home]] - this page
+- [[Home]] - this page
 - General Project Pages
   - [[Overview]]
   - [[Background]]
