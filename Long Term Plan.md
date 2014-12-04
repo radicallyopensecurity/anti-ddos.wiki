@@ -60,7 +60,7 @@ General Goals:
 * (2) AS centric approach: relate IP addresses to ASN's of defined zones => internal traffic;
   otherwise external traffic
 * (1) Detecting anomalous network behaviour, either on purpose (DDoS) or not
-* (2) Possibility to detect an anomaly as fast as possible, either automatically or manual
+* (2) Possibility to detect an anomaly as fast as possible (about 1 second), either automatically or manual
 * (2) templates for thresholds and types of detection rules (hosting provider, enterprise, mail provider)
 * (3) reputation and fingerprint database connection from central repository (on internet or in own domain)
   - default database on shipment of software
@@ -175,6 +175,7 @@ The web and CLI interfaces for controlling the system.
  * export / hashes
  * chain of custody of data
  * audit of changes
+* (2) improved packaging, perhaps Docker
 
 ## Target Environment
 
@@ -202,6 +203,10 @@ Mitigation engine types:
 - Local Scrubbing engine
 - Openflow configuration engine
 - netconf router config engine
+
+## Internal Design Goals
+
+- keep time as an abstract concept to allow replaying of historical attacks just like they were happening
 
 ## Future Development Ideas
 
