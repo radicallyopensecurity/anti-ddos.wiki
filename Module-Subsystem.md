@@ -10,7 +10,7 @@ You can override the following methods, which will be called by the container:
 - init(config)
 - restore(state)
 - status() > Status
-- tick(time) - move the internal clock forward, indicating no new data
+- process(event)
 - snapshot() > State
 - stop()
 
