@@ -52,4 +52,4 @@ Fields:
 - outputs: (type, ...)
 
 Methods:
-- tick()
+- process(event)
