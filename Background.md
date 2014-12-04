@@ -1,4 +1,8 @@
-# Project Background
+# Timeline
+
+Nov 2014: Project Started
+
+# Project Motivation
 
 A Distributed Denial-of-Service (DDoS) attack occurs when multiple systems flood the bandwidth or resources of one or more target systems, oftentimes web servers. This attack may originate from one or multiple compromised systems (i.e. a botnet). When a server is overloaded with connections, new connections can no longer be accepted. DDoS attackers oftentimes generate diverse attack traffic patterns and spoof IP sources both of which make it harder both to mitigate and to perform notice and takedowns.
 
