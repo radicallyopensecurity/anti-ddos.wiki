@@ -82,8 +82,10 @@ TODO:
 - [attack types](http://www.manageengine.com/products/netflow/problem-class-catalogue.html)
 - [Detecting Distributed Denial of Service Attacks: Methods, Tools and Future Directions](http://www.cs.uccs.edu/~jkalita/papers/2013/BhuyanMonowarComputerJournal2013.pdf), 2013 paper
 - [DDoS Detection and Alerting](http://homepages.staff.os3.nl/~delaat/rp/2013-2014/p47/report.pdf), 2013 master's thesis using NfSen from UvA
+- [The Network Data Handling War: MySQL vs. NfDump](http://wwwhome.cs.utwente.nl/~sperottoa/papers/2010/eunice2010.pdf)
+- [Netflow cookbook](https://code.google.com/p/renisac/wiki/Netflow_Cookbookv1)
 
-## Related Products
+## Related Commercial Products
 - Prolexic Technologies: DoS and DDoS Protection
 - AT&T Internet Protect: Distributed Denial of Service Defense
 - Verizon: DoS Defense Services
@@ -95,4 +97,52 @@ TODO:
 - Cisco Cyber Threat Defense Solution
 - [Manage Engine Netflow Analyser](http://www.manageengine.com/products/netflow/)
 - Cisco Traffic Anomaly Detector (TAD)
-- [Open Daylight Defense4All](https://wiki.opendaylight.org/view/Defense4All:User_Guide) (FOSS) 
+- [Open Daylight Defense4All](https://wiki.opendaylight.org/view/Defense4All:User_Guide) (FOSS)
+- [A list of tools, mostly commercial](http://www.switch.ch/network/projects/completed/TF-NGN/floma/software.html)
+
+## FOSS Netflow Analysis Tools
+
+- Free but many obsolete tools: http://www.networkuptime.com/tools/netflow/
+- SiLK - comprehensive analysis of flow data
+  - http://tools.netsa.cert.org/silk/docs.html
+  - http://sourceforge.net/projects/flowviewer/
+- NFQL http://nfql.vaibhavbajpai.com
+- Flow Collector https://code.google.com/p/flowd/
+- GPL Commercial netflow collectors and appliance http://www.ntop.org
+- Netflow record generators
+  - http://fprobe.sourceforge.net
+  - softflowd
+  - pfflowd
+
+
+## nfsen Plugins
+
+see http://nfsen.sourceforge.net/PluginGuide/plugin-guide.html
+
+list of plugins:
+- http://sourceforge.net/projects/nfsight/ (2014)
+- http://sourceforge.net/projects/surfmap/ (2014, can run standalone)
+- https://github.com/SSHCure/SSHCure (2014)
+- http://sourceforge.net/projects/hoststats/ (2014)
+- http://sourceforge.net/projects/flowdoh/ (2013)
+- http://www.muni.cz/ics/services/csirt/tools/rdpmonitor (2013)
+- http://www.muni.cz/ics/services/csirt/tools/sshmonitor (2013)
+- http://www.muni.cz/ics/services/csirt/tools/honeyscan (2012)
+- http://www.ccieflyer.com/2010-01-JasonRowley.php (2010, DDoS Detector)
+- http://sourceforge.net/projects/nfsen-plugins/files/ (2008) events, events-mail, botnet
+
+Backend Perl API Summary
+- init
+- run: profile / profilegroup / timeslot
+- NfProfile API, ProfilePath / ReadProfile
+- NfConf API, Pluginconf
+- reads nfdump files itself
+- condition: alert / alert file (flows) / timeslot
+- alert: alert / timeslow
+- Nfcomm API
+
+Frontend PHP API Summary
+- ParseInput($id)
+- Run($id)
+- SetMessage, $_SESSION, ParseForm
+- nfsenutil API (backend channel)
