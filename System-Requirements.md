@@ -22,7 +22,6 @@ The following requirements must be met in order to deliver a working product.
 - The system configuration must be in one place, as well as portable.
 
 #### Environment Requirements:
-- Hardware requirements must be defined.
 - The system must be able to run on dedicated hardware and on a virtual machine.
 
 #### Project Management Requirements:
