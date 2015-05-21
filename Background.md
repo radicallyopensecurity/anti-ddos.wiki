@@ -1,6 +1,7 @@
 # Timeline
 
 Nov 2014: Project Started
+30 Apr 2015: First meeting between NBIP, Radically Open Security and University of Twente to discuss the project.
 
 # Project Motivation
 
