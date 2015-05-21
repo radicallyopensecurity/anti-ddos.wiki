@@ -17,6 +17,7 @@ anti-ddos is a DDoS (Distributed Denial of Service) detection and mitigation app
   - [[Background]]
   - [[DDoS Attack Research]]
   - [[Long Term Plan]]
+    - [[System Requirements]]
   - [[MoU Phase 1]] - Memorandum of Understanding
 
 ## Contact
@@ -24,3 +25,7 @@ anti-ddos is a DDoS (Distributed Denial of Service) detection and mitigation app
 - **Home**: https://github.com/radicallyopensecurity/anti-ddos
 - **Email**: devin@radicallyopensecurity.com
 - **IRC**: (ask for information)
+
+##
+- Archived Pages:
+-- [[Long Term Plan (Archive)]]
