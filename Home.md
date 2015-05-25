@@ -9,6 +9,9 @@ anti-ddos is a DDoS (Distributed Denial of Service) detection and mitigation app
 - a simple packet analysis engine for DDoS-detection
 - and email alarms
 
+![Design Diagram](http://i61.tinypic.com/mtxzc8.png)
+
+
 ## TOC
 
 - [[Home]] - this page
