@@ -1,5 +1,6 @@
-TODO:
-- read [Traffic characteristics of common DoS tools](http://www.fi.muni.cz/reports/files/2014/FIMU-RS-2014-02.pdf), 2014 - long but promising
+## Introductory Background Reading
+- [Flow Monitoring Explained](http://eprints.eemcs.utwente.nl/25179/01/tutorial.pdf), Hofstede et al., 2014 - Tutorial describing the ins and outs of setting up a flow monitoring pipeline.
+- [Traffic characteristics of common DoS tools](http://www.fi.muni.cz/reports/files/2014/FIMU-RS-2014-02.pdf), Bukac, 2014 - An overview of relevant flow properties and how to use those to detect DDoS attacks.
 
 ## Classes of Attacks
 - Volume-based / Flood DDoS attacks
